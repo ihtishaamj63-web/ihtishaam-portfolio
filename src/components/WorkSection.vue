@@ -8,7 +8,6 @@
             class="nav-button"
             type="button"
             aria-label="Previous project"
-            :disabled="activeIndex === 0"
             @click="prev"
           >
             <span aria-hidden="true">←</span>
@@ -21,7 +20,6 @@
             class="nav-button"
             type="button"
             aria-label="Next project"
-            :disabled="activeIndex === projects.length - 1"
             @click="next"
           >
             <span aria-hidden="true">→</span>
@@ -326,12 +324,12 @@ watch(autoAllowed, (allowed) => {
 })
 
 function next() {
-  if (activeIndex.value < projects.length - 1) activeIndex.value += 1
+  activeIndex.value = (activeIndex.value + 1) % projects.length
   pauseForInteraction()
 }
 
 function prev() {
-  if (activeIndex.value > 0) activeIndex.value -= 1
+  activeIndex.value = (activeIndex.value - 1 + projects.length) % projects.length
   pauseForInteraction()
 }
 

@@ -6,7 +6,9 @@ export const experience = [
     title: 'Software Development Intern',
     org: 'LC Studio',
     current: true,
-    points: ['Started after graduating from Life Choices Academy.'],
+    points: [
+      'Served as Scrum Master for a PHP attendance tracking project, coordinating sprints, team collaboration, Git workflows and technical integration.',
+    ],
   },
   {
     period: 'Apr 2026',
@@ -27,6 +29,14 @@ export const experience = [
     points: [
       'Led and independently developed full-stack projects, overseeing technical direction, implementation, integration and code review.',
       'Completed Cisco Networking Academy training in cybersecurity fundamentals and data science, gaining foundational knowledge of security principles, data analysis and working with data.',
+    ],
+  },
+  {
+    period: 'Feb - Sep 2026',
+    title: 'Retail Promoter',
+    org: 'Prestige Cosmetics Group',
+    points: [
+      'Promoted products and assisted customers with product selection, communicating product information and supporting sales.',
     ],
   },
   {

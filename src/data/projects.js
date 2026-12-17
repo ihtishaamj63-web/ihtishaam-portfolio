@@ -7,6 +7,48 @@
 
 export const projects = [
   {
+    id: 'lc-attends',
+    name: 'Digital Attendance Tracking System',
+    year: '2026',
+    role: 'Scrum Master · technical coordinator',
+    summary:
+      'A PHP and MySQL attendance tracking system developed across coordinated teams. I established Git workflows, managed technical dependencies and facilitated sprint integration.',
+
+    overview:
+      'The Digital Attendance Tracking System provides digital attendance workflows for users and administrators. The team built the application with a PHP backend, MySQL database access through PDO, and responsive HTML, CSS and JavaScript interfaces.',
+
+    roleDetail:
+      'As Scrum Master and Technical Coordinator, I coordinated development teams and sprint activities, established Git workflows, managed technical dependencies and facilitated cross-team integration. I helped keep workstreams aligned and ensured the final implementation came together as one system.',
+
+    tech: [
+      'PHP',
+      'MySQL',
+      'PDO',
+      'JavaScript',
+      'HTML',
+      'CSS',
+    ],
+
+    achievements: [
+      'Coordinated sprint activities and cross-team technical integration',
+      'Established Git workflows for collaborative development',
+      'Managed technical dependencies and implementation priorities',
+      'Built a responsive PHP attendance system backed by MySQL and PDO',
+    ],
+
+    note: 'Developed as a coordinated team project using a PHP, MySQL and PDO stack.',
+
+    desktopShot: '/images/lc-attends-desktop.jpg',
+    desktopShotWidth: 1900,
+    desktopShotHeight: 869,
+    mobileShot: '/images/lc-attends-mobile.jpg',
+    mobileShotWidth: 354,
+    mobileShotHeight: 760,
+
+    github: 'https://github.com/LC-Studio-18/Digital-attendance-tracking-system-php',
+    live: 'https://lcattends.lcstudio-incubate.co.za/',
+  },
+  {
     id: 'pitchside',
     name: 'PitchSide',
     year: '2026',
