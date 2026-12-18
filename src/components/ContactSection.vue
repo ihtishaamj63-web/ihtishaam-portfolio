@@ -125,11 +125,9 @@ const emailDetails = computed(() => {
 })
 
 const mailtoUrl = computed(() => {
-  const params = new URLSearchParams({
-    subject: emailDetails.value.subject,
-    body: emailDetails.value.body,
-  })
-  return `mailto:${links.displayEmail}?${params.toString()}`
+  const subject = encodeURIComponent(emailDetails.value.subject)
+  const body = encodeURIComponent(emailDetails.value.body)
+  return `mailto:${links.displayEmail}?subject=${subject}&body=${body}`
 })
 
 function openDefaultEmail() {
